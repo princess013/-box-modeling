@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 1000px;
+    background-color: rgb(2, 84, 84);
+}
+.text{
+    width: 636px;
+height: 116px;
+background: #311313;
+font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+text-align: center;
+padding: 24px 17px 23px 28px;
+color: white;
+padding: 22px auto 55px;
+margin: auto;
+}
+.box{
+    width: 1000px;
+    height: 638px;
+    top: 193px;
+    left: 220px;
+    border-width: 10px;
+    background: #000000;
+    margin: auto;
+    margin-top: 50px;
+    border: 10px solid red;
+}
+.doiv{
+    width: 865px;
+height: 260px;
+background-color: aqua;
+color: black;
+font-size: x-large;
+margin: auto; 
+margin-top: 30px;
+background: #1FE8B7;
+}
+h6{
+    margin-left: 3%;
+    font-size: 24px;
+    padding-top: 7%;
+}
+ p{
+font-weight: 700;
+font-size: 24px;
+letter-spacing: 0%;
+margin-left: 25px;
+text-align: left;
+margin-top: %;
+line-height: 35px;
+}
+.doiv1{
+    width: 865px;
+height: 260px;
+background-color: aqua;
+color: black;
+font-size: x-large;
+margin: auto; 
+margin-top: 30px;
+background: #1FE8B7;
+}
